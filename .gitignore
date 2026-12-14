@@ -1,0 +1,25 @@
+# Go build and test artifacts
+/bin/
+/dist/
+/accounts
+/examples/accounts/accounts
+*.exe
+*.test
+*.prof
+*.out
+coverage.html
+/coverage/
+
+# Local Go workspace
+go.work
+go.work.sum
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+
+# Editor and macOS files
+.idea/
+.vscode/
+.DS_Store
